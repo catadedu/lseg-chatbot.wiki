@@ -13,7 +13,7 @@
 
 ### Flow Diagram
 ![image](https://github.com/user-attachments/assets/d2fec87b-9f76-4693-9e88-5558f05a8bb4)
-
+![image](https://github.com/user-attachments/assets/860b7262-6cbc-453e-bdb5-3c2c42aed82e)
 
 ### Screens:
 Chatbot open:
