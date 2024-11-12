@@ -14,6 +14,14 @@
 ### Flow Diagram
 ![image](https://github.com/user-attachments/assets/d2fec87b-9f76-4693-9e88-5558f05a8bb4)
 ![image](https://github.com/user-attachments/assets/860b7262-6cbc-453e-bdb5-3c2c42aed82e)
+The flow is implemented with Redux State manager. This is how real life chats work and this is the safest way to implement a finite state machine.
+
+### Future Enhancements:
+* Persistent State: Store user interactions and choices to maintain context across sessions.
+* Greetings: Personalize greetings like "Hello Catalin, welcome back!".
+* Flow definitions: My implementation is somewhat hardcoded to the flow described by the json given for this task. But imagine that any given json can generate a flow of interactions between the chatbot and user. That would be a production level feature with real business value.
+
+
 
 ### Screens:
 Chatbot open:
