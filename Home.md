@@ -12,6 +12,7 @@
 ![image](https://github.com/user-attachments/assets/5fad2fd7-5bc8-4298-a3ba-b0f46163b3e5)
 
 ### Flow Diagram
+![image](https://github.com/user-attachments/assets/d2fec87b-9f76-4693-9e88-5558f05a8bb4)
 
 
 ### Screens:
